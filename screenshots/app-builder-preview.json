@@ -1,0 +1,39 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lumen — Seeing the invisible inside a moving fluid",
+      "hasCanvas": true,
+      "bodyTextLen": 2339,
+      "bodyTextHash": "a93b45ce7feb7b7ecef04cd95be60d521991920545d1967a86f5e9a66b6f72d1",
+      "bodyTextPrefix": "Lumen. CRDS LIF FLOWS LOG BEAM STABLE OPTICAL DIAGNOSTICS · NON-",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lumen — Seeing the invisible inside a moving fluid",
+      "hasCanvas": true,
+      "bodyTextLen": 2308,
+      "bodyTextHash": "fb4f523a2036a5187c346d66cdc46be8f1effeafce300578412d8dcf84b39390",
+      "bodyTextPrefix": "Lumen. OPTICAL DIAGNOSTICS · NON-REACTIVE AND REACTIVE FLOWS CRD",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND WARNING: this looks like a game/canvas app but src/lib/og/site.json is missing \"type\": \"x:game\". X uses og:type=x:game to present the unfurl as a game card — set it in /workspace/src/lib/og/site.json per /workspace/.grok/skills/og/SKILL.md. Do not invent x:type or overload twitter:card as the game signal.",
+    "BRAND WARNING: this looks like a game/canvas app but /workspace/public/x-banner.jpg is missing. Games need a 50:11 X feed card (1200×264 JPEG) at public/x-banner.jpg — open /workspace/.grok/skills/og/SKILL.md and finish the brand-asset pass."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
